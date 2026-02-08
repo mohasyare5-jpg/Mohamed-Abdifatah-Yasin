@@ -1,0 +1,7 @@
+{
+  "name": "Shafici School Qardho Management System",
+  "description": "A comprehensive, AI-powered primary school management system for Shafici School Qardho, featuring student/teacher management, performance analytics, EVC Plus payments, and automated Somali SMS notifications.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
